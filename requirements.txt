@@ -1,0 +1,3 @@
+É nescessario instalar a biblioteca:
+
+discord
