@@ -1,10 +1,22 @@
+# =============================
+#       Importações
+# =============================
+
 import discord
 from discord.ext import commands
+
+# ===================================
+#       Configurações do Bot
+# ===================================
 
 intents = discord.Intents.default()
 intents.message_content = True
 
 bot = commands.Bot(command_prefix='!', intents=intents)
+
+# ===============================
+#       Variáveis Globais
+# ===============================
 
 embalagens_g = 75
 
@@ -19,12 +31,20 @@ produtos = {
     "Bancos de praça": (75000, "un"),
 }
 
+# ======================================
+#       1. Formatação de peso
+# ======================================
+
 
 def formatar_peso(peso: float) -> str:
     if peso >= 1000:
         return f"{peso / 1000:.2f} kg"
     else:
         return f"{peso:.0f} g"
+
+# ====================================
+#       Calculo de produtos
+# ====================================
 
 
 def calcular(quantidade: int) -> discord.Embed:
@@ -58,6 +78,9 @@ def calcular(quantidade: int) -> discord.Embed:
 
     return embed
 
+# ===============================
+#       Comandos do Bot
+# ===============================
 
 @bot.event
 async def on_ready():
