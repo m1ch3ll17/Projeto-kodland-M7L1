@@ -1,3 +1,3 @@
 # Proposta para o Projeto
 
-A ideia do projeto é desenvolver um site capaz de identificar, monitorar e apresentar focos de incêndio em um mapa interativo, mostrando esses focos em tempo real ou próximo disso. O site utilizará dados disponibilizados pela FIRMS, da NASA, por meio da API, para obter informações sobre focos de calor e incêndios detectados por satélites. Além de mostrar essas informações no mapa, o sistema vai notificar instituições e órgãos competentes, fazendo com que as autoridades responsáveis sejam informadas sobre as ocorrências.
+A ideia do projeto é desenvolver um bot do Discord que mostra, a partir da quantidade de embalagens recicláveis que a pessoa tem, o que dá para criar com elas, de frascos e camisetas a bancos e telhas ecológicas, mostrando como o lixo de hoje pode virar algo útil.
